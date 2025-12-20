@@ -1,4 +1,4 @@
-# 📚 Universidad - Proyectos Académicos
+# 📚 Universidad Tecnológica Nacional Facultad Regional de Rafaela - Proyectos Académicos
 
 Este repositorio contiene los programas y proyectos que desarrollé durante mi formación en la **Tecnicatura Universitaria en Programación** en la **UTN FRRa** (2023-2024). Cada rama corresponde a una materia específica y contiene los ejercicios y proyectos realizados en ella.
 
